@@ -2,6 +2,8 @@
 
 **A cooperative daily ecological restoration game built for Reddit using Devvit.**
 
+[![CI](https://github.com/Alafedoyinsola/common-ground/actions/workflows/ci.yaml/badge.svg)](https://github.com/Alafedoyinsola/common-ground/actions/workflows/ci.yaml)
+
 One island. One shared future. Every action makes a difference.
 
 Common Ground is a multiplayer community game where Reddit users work together to restore a shared island ecosystem. Players make daily restoration decisions across forests, wetlands, farmland, and villages. Each decision affects the island's ecological balance and community wellbeing.
@@ -119,7 +121,7 @@ A text fallback is provided for clients that cannot display the interactive post
 
 ### Requirements
 
-- Node.js 24 or later.
+- Node.js 24 or later (`.nvmrc` pins 24.18.0).
 - npm.
 - A Reddit account.
 - Access to Reddit's developer platform.
@@ -195,6 +197,8 @@ The unit test suite covers:
 - Terrain distribution preservation.
 - Invalid date handling.
 
+The same four checks run in GitHub Actions on every push and pull request to `main` ([`.github/workflows/ci.yaml`](.github/workflows/ci.yaml)).
+
 ## Current Project Scope
 
 The current implementation focuses on the core cooperative restoration experience.
@@ -223,7 +227,12 @@ Not currently implemented:
 - **Game engine:** Phaser
 - **Language:** TypeScript
 - **Repository:** https://github.com/Alafedoyinsola/common-ground
+- **Devvit app name:** `daily-game-lab` (set in [`devvit.json`](devvit.json))
 
 ## Acknowledgements
 
 Built with Reddit Devvit and Phaser.
+
+## License
+
+BSD-3-Clause. The [`LICENSE`](LICENSE) file is inherited from Reddit's Devvit starter template.
